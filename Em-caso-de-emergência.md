@@ -65,3 +65,7 @@ O script irá:
 
 ## 📝 Observações
 - O modelo do email pode ser alterado no método `triggerBreachNotificationEmail` no arquvio `notify-breach.js`
+
+## 📁 Estrutura do código
+- notify-breach.js = arquivo de execução principal, que restaura o banco e utiliza chama o serviço de emails
+- email.services.js = arquivo de serviço responsável por fazer a conexão para pegar credenciais de oauth2 e enviar emails
